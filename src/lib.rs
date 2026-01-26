@@ -22,7 +22,7 @@ pub enum BQ25773Error<I2cError> {
     RegisterSizeError,
 }
 
-const BQ_ADDR: u8 = 0x6B;
+const BQ_ADDR: u8 = 0x3F;
 const LARGEST_REG_SIZE_BYTES: usize = 2;
 
 /// BQ25773 interface, which takes an async I2C bus
