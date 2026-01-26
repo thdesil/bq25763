@@ -59,14 +59,6 @@ CHARGE_OPTION_0_A:
       base: bool
       start: 6
       description:  Disable system under voltage protection.
-    EN_CMP_LATCH:
-      base: bool
-      start: 7
-      description:  Enable Latch of Independent Comparator. Comparator
-                    output with effective low. If enabled in PROCHOT
-                    profile PP_CMP=1b, STAT_COMP bit keep 1b after
-                    triggered until read by host and clear. host can clear
-                    CMPOUT pin by toggling this EN_CMP_LATCH bit.
 
 CHARGE_OPTION_0_B:
   type: register
